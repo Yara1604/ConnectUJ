@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect UJ - Campus Helpdesk Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Login/Signup Page -->
+    <div id="authPage" class="auth-container">
+        <div class="auth-box">
+            <div class="logo-container">
+                <div class="logo-circle">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path>
+                    </svg>
+                </div>
+                <h1>Connect UJ</h1>
+                <p>Campus Helpdesk & Service Portal</p>
+            </div>
+
+            <!-- Login Form -->
+            <form id="loginForm" class="auth-form">
+                <div class="form-group">
+                    <label>University Email</label>
+                    <div class="input-wrapper">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                        <input type="email" class="form-control" id="loginEmail" placeholder="your.email@uj.edu.jo" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Password</label>
+                    <div class="input-wrapper">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                        </svg>
+                        <input type="password" class="form-control" id="loginPassword" placeholder="Enter password" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-primary">Login</button>
+            </form>
+
+            <!-- Signup Form (Hidden by default) -->
+            <form id="signupForm" class="auth-form hidden">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <div class="input-wrapper">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                        </svg>
+                        <input type="text" class="form-control" id="signupName" placeholder="Ahmad Hassan" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>University Email</label>
+                    <div class="input-wrapper">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                        <input type="email" class="form-control" id="signupEmail" placeholder="your.email@uj.edu.jo" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Password</label>
+                    <div class="input-wrapper">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                        </svg>
+                        <input type="password" class="form-control" id="signupPassword" placeholder="Create a password" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Confirm Password</label>
+                    <div class="input-wrapper">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                        </svg>
+                        <input type="password" class="form-control" id="signupConfirmPassword" placeholder="Confirm your password" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-primary">Sign Up</button>
+            </form>
+
+            <div class="toggle-auth">
+                <button id="toggleAuthBtn" class="link-btn">Don't have an account? Sign Up</button>
+            </div>
+
+            <div class="demo-accounts">
+                <p style="text-align: center; font-weight: 600; margin-bottom: 12px;">Demo Accounts</p>
+                <small>👨‍🎓 Student: student@uj.edu.jo</small>
+                <small>👨‍💼 Agent: agent@uj.edu.jo</small>
+                <small>👨‍💻 Admin: admin@uj.edu.jo</small>
+                <small style="margin-top: 10px; color: #9ca3af;">Password: any (demo mode)</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main App -->
+    <div id="appContainer" class="app-container hidden">
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h1>Connect UJ</h1>
+                <button class="menu-toggle" onclick="toggleSidebar()">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <ul class="nav-menu" id="navMenu"></ul>
+            <div class="sidebar-footer">
+                <button class="logout-btn" onclick="logout()">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"></path>
+                    </svg>
+                    <span>Logout</span>
+                </button>
+            </div>
+        </nav>
+
+        <div class="main-content">
+            <header class="header">
+                <h2 id="pageTitle">Dashboard</h2>
+                <div class="user-info">
+                    <div class="user-avatar" id="userAvatar">A</div>
+                    <div class="user-details">
+                        <div class="user-name" id="userName">User</div>
+                        <div class="user-role" id="userRole">Role</div>
+                    </div>
+                </div>
+            </header>
+
+            <main class="content">
+                <!-- Dashboard -->
+                <div id="dashboardPage" class="page-content">
+                    <div class="stats-grid" id="statsGrid"></div>
+                    <div class="card">
+                        <h3>Recent Tickets</h3>
+                        <div class="ticket-list" id="recentTickets"></div>
+                    </div>
+                </div>
+
+                <!-- Chatbot -->
+                <div id="chatbotPage" class="page-content hidden">
+                    <div class="chatbot-container">
+                        <div class="chatbot-header">
+                            <h2>AI Campus Assistant</h2>
+                            <p>Ask me anything about UJ services</p>
+                        </div>
+                        <div class="chatbot-messages" id="chatMessages"></div>
+                        <div class="chatbot-input">
+                            <input type="text" id="chatInput" placeholder="Type your question..." onkeypress="if(event.key==='Enter') sendMessage()">
+                            <button class="btn btn-blue" onclick="sendMessage()">Send</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tickets -->
+                <div id="ticketsPage" class="page-content hidden">
+                    <div class="page-header">
+                        <div>
+                            <h2>Support Tickets</h2>
+                            <p>Manage and track your support requests</p>
+                        </div>
+                        <button class="btn btn-blue" onclick="showCreateTicket()" id="createTicketBtn">+ New Ticket</button>
+                    </div>
+                    <div class="card">
+                        <div class="ticket-filters" id="ticketFilters"></div>
+                        <div class="ticket-list" id="ticketsList"></div>
+                    </div>
+                </div>
+
+                <!-- Admin -->
+                <div id="adminPage" class="page-content hidden">
+                    <div class="page-header">
+                        <div>
+                            <h2>Admin Panel</h2>
+                            <p>Manage system settings and content</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="admin-tabs">
+                            <button class="tab-btn active" onclick="switchTab('faqs')">FAQs</button>
+                            <button class="tab-btn" onclick="switchTab('analytics')">Analytics</button>
+                            <button class="tab-btn" onclick="switchTab('users')">Users</button>
+                        </div>
+                        <div id="faqsTab" class="tab-content active"></div>
+                        <div id="analyticsTab" class="tab-content"></div>
+                        <div id="usersTab" class="tab-content"></div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Modals -->
+    <div id="createTicketModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Create New Ticket</h3>
+                <button class="close-modal" onclick="closeModal('createTicketModal')">×</button>
+            </div>
+            <form id="createTicketForm">
+                <div class="form-group">
+                    <label>Title</label>
+                    <input type="text" class="form-control" id="ticketTitle" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Category</label>
+                        <select class="form-control" id="ticketCategory">
+                            <option>Technical</option>
+                            <option>Academic</option>
+                            <option>Financial</option>
+                            <option>Library</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Priority</label>
+                        <select class="form-control" id="ticketPriority">
+                            <option>Low</option>
+                            <option selected>Medium</option>
+                            <option>High</option>
+                            <option>Critical</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Description</label>
+                    <textarea class="form-control" id="ticketDescription" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-blue">Submit Ticket</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="viewTicketModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Ticket Details</h3>
+                <button class="close-modal" onclick="closeModal('viewTicketModal')">×</button>
+            </div>
+            
+            <div class="ticket-info-box" style="background: #f3f4f6; padding: 15px; border-radius: 8px; margin-bottom: 20px;">
+                <h4 id="viewTicketTitle" style="margin-bottom: 5px;">Title</h4>
+                <p id="viewTicketDesc" style="color: #4b5563; font-size: 14px; margin-bottom: 10px;">Description...</p>
+                <div style="font-size: 12px; color: #6b7280;">
+                    <span id="viewTicketCategory">Category</span> • 
+                    <span id="viewTicketPriority">Priority</span>
+                </div>
+            </div>
+
+            <div id="ticketResponses" style="margin-bottom: 20px; max-height: 200px; overflow-y: auto;">
+                </div>
+
+            <form id="updateTicketForm">
+                <input type="hidden" id="viewTicketId"> <div class="form-group">
+                    <label>Update Status</label>
+                    <select class="form-control" id="updateTicketStatus">
+                        <option value="Open">Open</option>
+                        <option value="In Progress">In Progress</option>
+                        <option value="Resolved">Resolved</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Add Response</label>
+                    <textarea class="form-control" id="updateTicketResponse" rows="3" placeholder="Type your reply here..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-blue" style="width: 100%;">Update Ticket</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
